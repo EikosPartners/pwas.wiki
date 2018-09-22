@@ -38,7 +38,19 @@ This application has some very heavily used dependencies. In some cases, you may
 
 ### JS Catalyst
 
+[JSCatalyst](https://github.com/EikosPartners/jscatalyst/wiki) is an open source Vue component toolkit designed to build realtime dashboards and chart visualizations that are highly customizable and functional. We used JSCatalyst to provide stunning interactive data visualizations to several of our PWAs, allowing users to better understand and represent their data.  
 
+As one of the primary packages used in this application, installing it to your computer is necessary to run the application at this juncture. To install JSCatalyst globally, run the following installation:
+
+```bash
+$ npm install -g jscatalyst
+```
+
+After successfully installing JSCatalyst, make sure to reinstall it into the application at the root directory using: 
+
+```bash
+$ npm run install-all
+```
 
 ### Glue 42
 
