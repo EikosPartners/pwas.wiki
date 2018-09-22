@@ -25,3 +25,5 @@ Micro frontends are fully encapsulated application features that function with c
 - **Performance**: A frontend composed of multiple independent features can load each component separately, greatly improving the user experience. This allows users to navigate the application before slower features finish loading as opposed showing the user a loading screen that greatly detracts from the user experience. Thus users can interact with the faster components until the slower features finish loading and seamlessly integrate themselves into the application. 
 
 While developing an application using micro frontends clearly has its benefits, it requires a high level of communication. Features must maintain a consistent and uniform style and appearance and a pre-defined messaging structure to facilitate communication between them. 
+
+For more information about Micro Frontends, check out this [article](http://www.eikospartners.com/blog/micro-frontend-architecture-and-fintech-apps-why-its-the-way-forward). 
