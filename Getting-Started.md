@@ -14,7 +14,7 @@ The root folder for PWAs consists of multiple separately developed features buil
 
 After cloning this project from GitHub, navigate to the root directory: `pwas/`.
 
-You will notice that this folder includes several separately developed projects, each containing a unique and independent micro frontend PWA. To simplify the execution of the application, we have scripted a number of commands that you can run in the CLI of the root directory. 
+You will notice that this folder includes several separately developed projects, each containing a unique and independent micro frontend PWA. To simplify the execution of the application, we have [scripted](https://github.com/EikosPartners/pwas/blob/master/package.json) a number of commands that you can run in the CLI of the root directory. 
 
 ### Installing
 
@@ -31,7 +31,7 @@ Next, install all of the [dependencies](https://github.com/EikosPartners/pwas/wi
 $ npm run install-all
 ```
 
-This command will automatically run the following for each pwa directory in `pwas/`:
+This command will automatically run the following command sequence for each pwa directory in `pwas/`:
 
 ```bash
 $ cd [each-pwa-directory]
