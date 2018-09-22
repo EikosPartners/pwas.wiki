@@ -34,7 +34,7 @@ $ npm run install-all
 This command will automatically run the following command sequence for each pwa directory in `pwas/`:
 
 ```bash
-$ cd [each-pwa-directory]
+$ cd [pwa-directory]
 $ npm install
 ```
 
@@ -45,19 +45,22 @@ $ npm run install-bar-pwa
 ```
 ### Updating
 
-To update dependencies for each PWA from the root folder, run
+To update the dependencies for each PWA from the root folder, run
 
 ```bash
 $ npm run update-all
 ```
-This will run `npm update` in each individual PWA folder. If you only want to update one PWA, you can do so from the root folder as well as from the specific PWA folder:
+This will run the following command sequence for each individual PWA directory:
 
 ```bash
-// Update from the root
-$ npm run update-heat-pwa
-// Update from the PWA folder
-$ cd heat-pwa
+$ cd [pwa-directory]
 $ npm update
+```
+
+If you only want to update the dependencies of a specific PWA, you can do so by running `$ npm run update-[pwa-folder]`. For example, to update dependencies for **Heat PWA**, you would run
+
+```bash
+$ npm run update-heat-pwa
 ```
 
 ### Serving
