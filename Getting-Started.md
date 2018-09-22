@@ -4,15 +4,31 @@ The root folder for PWAs consists of multiple separately developed features buil
 
 ## Setup 
 
+After cloning this project from GitHub, navigate to the root directory: `pwas/`.
 
-To install all dependencies from the root PWA folder, run
+You will notice that this folder includes several separately developed projects, each containing a unique and independent micro frontend PWA. To simplify the execution of the application, we have scripted a number of commands that you can run in the CLI of the root directory. 
+
+To gain access to these commands, run:
 
 ```bash
+// In the top level pwas/ directory
 $ npm install
+```
+
+Next, install all of the dependencies in each of the PWAs stored in `pwas/`. Using the script we provided you can simply run:
+
+```bash
 $ npm run install-all
 ```
 
-To install dependencies for an individual PWA you can use `npm run install-[folder-name]`. For example, to install dependencies for **Bar PWA**, you would run
+This command will automatically run the following for each pwa directory in `pwas/`:
+
+```bash
+$ cd <each-pwa-directory>
+$ npm install
+```
+
+In situations where you only wish to install the dependencies of a specific directory, use `$ npm run install-[folder-name]`. For example, to install dependencies for **Bar PWA**, you would run
 
 ```bash
 $ npm run install-bar-pwa
