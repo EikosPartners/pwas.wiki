@@ -3,6 +3,10 @@
 The root folder for PWAs consists of multiple separately developed features built in different projects. The following instruction will guide you through the setting up the project and running it effectively. 
 
 - [Setup](https://github.com/EikosPartners/pwas/wiki/Getting-Started/#setup)
+  - [Installing](https://github.com/EikosPartners/pwas/wiki/Getting-Started/#installing)
+  - [Updating](https://github.com/EikosPartners/pwas/wiki/Getting-Started/#updating)
+  - [Serving](https://github.com/EikosPartners/pwas/wiki/Getting-Started/#serving)
+  - [Building](https://github.com/EikosPartners/pwas/wiki/Getting-Started/#building)
 - [Dependencies](https://github.com/EikosPartners/pwas/wiki/Getting-Started/#dependencies)
 
 
@@ -12,6 +16,8 @@ After cloning this project from GitHub, navigate to the root directory: `pwas/`.
 
 You will notice that this folder includes several separately developed projects, each containing a unique and independent micro frontend PWA. To simplify the execution of the application, we have scripted a number of commands that you can run in the CLI of the root directory. 
 
+### Installing
+
 To gain access to these commands, run:
 
 ```bash
@@ -19,7 +25,7 @@ To gain access to these commands, run:
 $ npm install
 ```
 
-Next, install all of the dependencies in each of the PWAs stored in `pwas/`. Using the script we provided you can simply run:
+Next, install all of the [dependencies](https://github.com/EikosPartners/pwas/wiki/Getting-Started/#dependencies) in each of the PWAs stored in `pwas/`. Using the script we provided you can simply run:
 
 ```bash
 $ npm run install-all
@@ -28,7 +34,7 @@ $ npm run install-all
 This command will automatically run the following for each pwa directory in `pwas/`:
 
 ```bash
-$ cd <each-pwa-directory>
+$ cd [each-pwa-directory]
 $ npm install
 ```
 
@@ -37,6 +43,7 @@ In situations where you only wish to install the dependencies of a specific dire
 ```bash
 $ npm run install-bar-pwa
 ```
+### Updating
 
 To update dependencies for each PWA from the root folder, run
 
@@ -52,6 +59,11 @@ $ npm run update-heat-pwa
 $ cd heat-pwa
 $ npm update
 ```
+
+### Serving
+
+### Building 
+
 ## Dependencies
 
 This application has some very heavily used dependencies. In some cases, you may need to install them to your computer so that the application runs as intended. 
@@ -74,6 +86,4 @@ $ npm run install-all
 
 ### Glue 42
 
-
-## Building
 
