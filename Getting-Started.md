@@ -65,7 +65,58 @@ $ npm run update-heat-pwa
 
 ### Serving
 
+Using [http-server](https://www.npmjs.com/package/http-server) we can launch our PWAs in production mode. This provides us with an excellent tool for testing and tweaking the production build of our application without having to [build](https://github.com/EikosPartners/pwas/wiki/Getting-Started/#building) it first. As with installing and updating, we have also made serving this development version of the application quick and easy.
+
+If you wish to serve every PWA from the root directory, run the following command in your console:
+
+```bash
+$ npm run serve-all
+```
+
+This will navigate into each PWA directory and serve the development build using http-server. If you wish to serve a specific PWA, use the `$ npm run [folder-name]`. For example, to serve the **Pie PWA**,
+
+```bash
+$ npm run pie-pwa
+```
+
+**Important Note** For optimal control over the PWAs and server, the server must be run separately. We wrote a command that allows you to run the server from the root directory using [nodemon](https://nodemon.io/):
+
+```bash
+$ npm run server
+```
+
+With the server and PWAs running, you will be able to easily test features and functionality using this light-weight build. 
+
+
 ### Building 
+
+To test the full build of the application you must first execute the `$ npm run build` command for each PWA. To build a specific PWA from the root directory:
+
+```bash
+$ npm run build-[folder-name]
+```
+
+To build each of the PWAs at once:
+
+```bash
+$ npm run build-all 
+```
+
+> **NOTE**: Building the application package takes much longer than simply serving it. It may take several minutes. 
+
+Once the build is complete, serve all of the built PWAs using the following command:
+
+```bash
+$ npm run run-all-built
+```
+
+Or, to run the built version of a specific PWA execute `$ npm run [folder-name]-built`. For example, run the built version of the **Bar PWA**:
+
+```bash
+$ npm run bar-pwa-built
+```
+
+> **NOTE**: it is important to execute our scripted commands because they specify which localhost port to serve to. Without the correct port, the PWAs could have issue connecting to the server. 
 
 ## Dependencies
 
